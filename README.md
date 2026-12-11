@@ -1,9 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-color: #1D1C1D;
+    }
+  </style>
+</head>
+  
 <div class="image-container">
-inline {
+.inline {
   display: inline-block;
 }
 
-w-50 {
+.w-50 {
   width: 50%;
 }
 
@@ -28,4 +38,5 @@ w-50 {
 </span>
 
 </div>
-
+</body>
+</html>
