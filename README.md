@@ -1,9 +1,9 @@
 <div class="image-container">
-.inline {
+inline {
   display: inline-block;
 }
 
-.w-50 {
+w-50 {
   width: 50%;
 }
 
